@@ -1,0 +1,28 @@
+{
+    "news": [
+        {
+            "title": "StarClient 2.1: Lançamento Oficial!",
+            "Author": "Time StarClient",
+            "unixtime": 1752105240,
+            "subtitle": "Descubra a versão mais recente e otimizada.",
+            "body": "Com grande satisfação, anunciamos o lançamento oficial do **StarClient 2.1**! Esta versão integra o **OptiFine HD U M5**, oferecendo uma experiência visual aprimorada e desempenho otimizado. Agradecemos a todos que contribuíram para este lançamento e esperamos que desfrutem de todas as novidades.",
+            "img": ""
+        },
+        {
+            "title": "StarClient: Novas Funcionalidades!",
+            "Author": "BreadCat",
+            "unixtime": 1734487980,
+            "subtitle": "Experiência de jogo elevada com OptiFine.",
+            "body": "Estamos animados em apresentar as **novas funcionalidades do StarClient**, agora com o **OptiFine HD U M5** integrado! Explore um mundo de possibilidades com gráficos aprimorados e maior fluidez. Seu feedback é muito importante para nós, faça parte da comunidade Star!",
+            "img": ""
+        },
+        {
+            "title": "Notícias StarClient: Mantenha-se Atualizado!",
+            "Author": "StarClient",
+            "unixtime": 1734183120,
+            "subtitle": "Fique por dentro das atualizações do Star.",
+            "body": "Autor Klyleenb",
+            "img": ""
+        }
+    ]
+}
